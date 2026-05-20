@@ -1,0 +1,3 @@
+## 2024-06-25 - Implicit Labels in Form Inputs
+**Learning:** Starter files frequently omit explicit `<label>` elements for inputs, instead relying on placeholders or default dropdown options. This is a common accessibility issue for screen readers.
+**Action:** When making UX improvements to such forms, prioritize adding `aria-label` attributes to ensure screen reader compatibility without altering existing visual designs or layouts.
