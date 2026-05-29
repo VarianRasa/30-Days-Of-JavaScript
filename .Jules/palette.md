@@ -1,0 +1,3 @@
+## 2024-03-24 - Screen Reader Compatibility in Starter Projects
+**Learning:** Starter projects often lack basic accessibility attributes like `aria-label` for inputs without visual labels and `alt` tags for images, which are essential for screen reader compatibility.
+**Action:** When working on generic HTML files in the repository, add missing `aria-label` and `alt` attributes to ensure screen reader users have a context-rich experience without disrupting the original layout or visual design.
