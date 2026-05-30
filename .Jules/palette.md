@@ -1,0 +1,3 @@
+## 2024-03-20 - Starter Template Accessibility Patterns
+**Learning:** Starter project files (like Solar System project) frequently rely on placeholder text rather than explicit labels or `aria-labels` for form inputs and selects, leading to poor screen reader experiences by default.
+**Action:** When working on starter files, proactively add `aria-label` attributes to inputs/selects and `alt` attributes to images to establish baseline accessibility without needing to introduce visible `<label>` tags that might disrupt the starter layout.
