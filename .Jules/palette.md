@@ -1,0 +1,3 @@
+## 2024-06-02 - Reliance on Placeholders in Starter HTML Files
+**Learning:** Starter HTML files in this repository frequently omit accessible labels for form inputs (relying solely on placeholders) and `alt` attributes for images. This creates accessibility barriers for screen reader users who cannot perceive placeholders or the purpose of images contextually.
+**Action:** When updating starter files for UX/accessibility improvements, consistently add `aria-label` attributes to form elements (inputs and selects) and `alt` attributes to images. This approach ensures screen reader compatibility without altering the existing visual designs, layouts, or CSS structures that students might be relying on.
