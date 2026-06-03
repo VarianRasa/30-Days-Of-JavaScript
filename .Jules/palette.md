@@ -1,0 +1,3 @@
+## 2024-05-18 - Missing Accessibility Labels in Starter Files
+**Learning:** Starter files across this repository (like `24_Day_Project_solar_system/24_day_starter/index.html`) frequently omit accessible labels for input and select elements, relying entirely on visual placeholders. Images also frequently lack `alt` text. This is a common pattern in educational starter code that creates immediate barriers for screen reader users.
+**Action:** When working on starter templates, proactively audit interactive elements for missing `aria-label` or `<label>` tags, and images for `alt` attributes. Adding these attributes is a safe, high-impact micro-UX improvement that does not disrupt the intended visual design or functionality.
