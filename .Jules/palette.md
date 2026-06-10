@@ -1,0 +1,3 @@
+## 2024-03-20 - Missing Accessible Attributes in Starter HTML Templates
+**Learning:** Starter HTML templates in educational repositories often lack basic accessibility features like `aria-label` for inputs and `alt` attributes for images, relying instead on visual context or placeholders. This creates barriers for screen reader users early in the learning process.
+**Action:** Always proactively review starter HTML files and inject appropriate `aria-label` and `alt` attributes. This ensures screen reader compatibility without altering the intended visual design or layout constraints of the lesson.
