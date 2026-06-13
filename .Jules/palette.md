@@ -1,0 +1,3 @@
+## 2024-05-19 - Missing form labels and image alt attributes in starter files
+**Learning:** Starter HTML files in this repository frequently omit accessible labels for inputs (relying only on placeholders) and `alt` attributes for images, which makes them inaccessible to screen readers and violates web accessibility standards.
+**Action:** When working on UI enhancements in this repository, always verify that form elements have explicit `<label>` tags or `aria-label` attributes, and that images have descriptive `alt` attributes. If missing, add them (preferably `aria-label` and `alt` to maintain existing visual design) without altering layout or CSS.
