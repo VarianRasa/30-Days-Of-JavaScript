@@ -1,0 +1,3 @@
+## 2024-06-17 - Tutorial Projects Missing Form Accessibility
+**Learning:** Interactive tutorial projects in this repository (e.g., Solar System calculator) consistently use standalone `<input>` and `<select>` elements without associated `<label>` tags or `aria-label` attributes, relying solely on visual context or placeholder text (which disappears on entry and is not screen-reader accessible).
+**Action:** Consistently verify and add `aria-label` attributes to inputs and selects in tutorial starter files to ensure screen reader users can understand the required inputs without altering the visual layout of the tutorials.
