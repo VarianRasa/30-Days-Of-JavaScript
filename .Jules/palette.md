@@ -1,0 +1,3 @@
+## 2024-03-24 - Missing accessibility attributes in tutorial starter files
+**Learning:** Interactive tutorial starter files in this repository (e.g., within day projects like the Solar System calculator) frequently use `<input>` and `<select>` elements without associated `<label>` tags or `aria-label` attributes, which significantly impacts accessibility for screen reader users relying on those components.
+**Action:** Actively scan for and append `aria-label`s to unlabelled `<input>`, `<select>`, and `<button>` elements in `.html` starter files to establish a baseline of accessibility. Provide `alt` text to images where decorative or unlabelled.
