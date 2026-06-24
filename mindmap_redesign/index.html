@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindMap Pro | Redesign</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="top-nav">
+            <div class="left-controls">
+                <button class="icon-btn" aria-label="Go Back"><i class="fas fa-arrow-left"></i></button>
+                <h1 class="project-title">2026-06-26 mindmap</h1>
+            </div>
+            <div class="right-controls">
+                <button class="icon-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <div class="user-pill">
+                    <span class="user-initial">V</span>
+                    <button class="calendar-btn" aria-label="Calendar"><i class="far fa-calendar"></i> <i class="fas fa-chevron-down"></i></button>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <!-- Left Sidebar -->
+            <aside class="sidebar left-palette" id="leftSidebar">
+                <button class="toggle-sidebar" aria-label="Toggle Palette"><i class="fas fa-chevron-left"></i></button>
+                <div class="palette-header">
+                    <h2>Node Palette</h2>
+                </div>
+                <nav class="palette-items">
+                    <button class="palette-item task" data-type="task">
+                        <div class="icon-wrapper"><i class="fas fa-check-circle"></i></div>
+                        <span>Task</span>
+                    </button>
+                    <button class="palette-item kanban" data-type="kanban">
+                        <div class="icon-wrapper"><i class="fas fa-columns"></i></div>
+                        <span>Kanban</span>
+                    </button>
+                    <button class="palette-item plan" data-type="plan">
+                        <div class="icon-wrapper"><i class="fas fa-bezier-curve"></i></div>
+                        <span>Plan</span>
+                    </button>
+                    <button class="palette-item note" data-type="note">
+                        <div class="icon-wrapper"><i class="fas fa-bars-staggered"></i></div>
+                        <span>Note</span>
+                    </button>
+                    <button class="palette-item journal" data-type="journal">
+                        <div class="icon-wrapper"><i class="fas fa-book"></i></div>
+                        <span>Journal</span>
+                    </button>
+                    <button class="palette-item habit" data-type="habit">
+                        <div class="icon-wrapper"><i class="fas fa-arrows-rotate"></i></div>
+                        <span>Habit</span>
+                    </button>
+                    <button class="palette-item goal" data-type="goal">
+                        <div class="icon-wrapper"><i class="fas fa-flag"></i></div>
+                        <span>Goal</span>
+                    </button>
+                    <button class="palette-item link" data-type="link">
+                        <div class="icon-wrapper"><i class="fas fa-link"></i></div>
+                        <span>Link</span>
+                    </button>
+                </nav>
+                <div class="palette-footer">
+                    <button class="routines-btn"><i class="fas fa-layer-group"></i> Routines</button>
+                </div>
+            </aside>
+
+            <!-- Canvas Area -->
+            <section class="canvas-container" id="canvas">
+                <div class="grid-overlay"></div>
+                <!-- Nodes will be rendered here -->
+            </section>
+
+            <!-- Right Sidebar -->
+            <aside class="sidebar right-details" id="rightSidebar">
+                <header class="details-header">
+                    <div class="title-group">
+                        <i class="fas fa-bars-staggered"></i>
+                        <h2>New Note</h2>
+                    </div>
+                    <div class="action-group">
+                        <button class="icon-btn" aria-label="Fullscreen"><i class="fas fa-expand"></i></button>
+                        <button class="icon-btn" aria-label="Edit"><i class="fas fa-pen"></i></button>
+                        <button class="icon-btn" aria-label="Close" id="closeDetails"><i class="fas fa-times"></i></button>
+                    </div>
+                </header>
+                <div class="details-content">
+                    <p class="placeholder-text">Quick details for note</p>
+                    <p class="hint-text">View fullscreen for complete details.</p>
+                </div>
+            </aside>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
