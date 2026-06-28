@@ -1,0 +1,3 @@
+## 2024-05-17 - Missing ARIA Labels in Tutorial Starter Files
+**Learning:** Interactive tutorial starter files in this repository (e.g., within day projects like the Solar System calculator) frequently use `<input>` and `<select>` elements without associated `<label>` tags or `aria-label` attributes.
+**Action:** Always check interactive form elements in starter files for missing accessibility attributes and add `aria-label`s to these elements as a standard accessibility improvement pattern.
