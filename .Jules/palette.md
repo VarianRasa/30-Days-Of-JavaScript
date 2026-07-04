@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessibility pattern for interactive tutorial files
+**Learning:** Interactive tutorial starter files (like those in the '30 Days of JavaScript' subdirectories, e.g. the Solar System calculator) frequently use `<input>` and `<select>` form elements without associated explicit `<label>` tags or `aria-label` attributes, leading to screen reader inaccessible forms.
+**Action:** Adding explicit `aria-label`s to these unlabelled structural elements is a safe, standard, and highly effective accessibility improvement pattern for these types of educational starter files without needing to alter their visual structure.
